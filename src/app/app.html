@@ -1,7 +1,32 @@
-<input type="number"[(ngModel)]="firstNumber" (change)="calculate()" [ngClass] = >
-<input type="number"[(ngModel)]="secondNumber" (change)="calculate()">
-<button [ngClass] = "isResultEven ? 'crimson-btn' : 'magenta-btn'" (click)="calculate()">calculate</button>
-<div>
-  <input type="number" [(ngModel)]="result" readonly>
+<div appSuperButton class="container">
+  <div class="box-input">
+    <input type="number"[(ngModel)]="firstNumber" (change)="calculate()">
+    <input type="number"[(ngModel)]="secondNumber" (change)="calculate()">
+    <button [ngClass] = "isResultEven ? 'crimson-btn' : 'magenta-btn'" (click)="calculate()">calculate</button>
+  </div>
+
+  
+  <div>
+    <input type="number" [(ngModel)]="result" readonly>
+  </div>
+
+  <div class="box-btn">
+    <button [ngClass]="classes">non servo a niente</button>
+    <button (click)="activateColor()">attiva colore background</button>
+    <button (click)="activateMediumFont()">metti il font medium</button>
+    <button (click)="activateBlueFont()">metti il font blu</button>
+    <button (click)="increasePadding()">aumenta il padding</button>
+  </div>
+
+  <div class="box">
+    <p [ngStyle]="pStyle">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sed praesentium tenetur veniam recusandae, error ipsum nihil dolorem deserunt illum cum.</p>
+    <div class="box-ctn">
+      <button appSuperButton (click)="decreaseFont()">-</button>
+      <button  (click)="increaseFont()">+</button>
+      <button  (click)="toggleBold()">bold</button>
+    </div>
+    
+  </div>
 </div>
+
 <router-outlet></router-outlet>

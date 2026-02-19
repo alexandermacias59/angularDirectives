@@ -1,3 +1,31 @@
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+.box-input {
+    display: flex;
+    gap: 10px;
+}
+.box-btn {
+    display: flex;
+    gap: 10px;
+}
+.box{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+.box-ctn{
+    display: flex;
+    gap: 20px;
+}
 .crimson-btn{
     background-color: crimson;
     color: white;
@@ -24,4 +52,24 @@
 }
 .magenta-btn:hover{
     background-color: darkmagenta;
+}
+
+.btn-color{
+    background-color: lightblue;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+.blue-font{
+    color: blue;
+}
+.medium-font{
+    font-weight: 500;
+}
+.btn-padding{
+    padding: 15px 30px;
 }
