@@ -1,0 +1,7 @@
+<input type="number"[(ngModel)]="firstNumber" (change)="calculate()" [ngClass] = >
+<input type="number"[(ngModel)]="secondNumber" (change)="calculate()">
+<button [ngClass] = "isResultEven ? 'crimson-btn' : 'magenta-btn'" (click)="calculate()">calculate</button>
+<div>
+  <input type="number" [(ngModel)]="result" readonly>
+</div>
+<router-outlet></router-outlet>
